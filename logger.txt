@@ -1,0 +1,213 @@
+Method -> POST - Time -> 1779417734454 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779417789677 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779418027091 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779418518106 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779418754853 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779419090338 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779419210694 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779419382242 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779419490270 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779419766979 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779419882953 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779425816779 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779426656367 - URL -> /api/issues
+
+Method -> POST - Time -> 1779426656405 - URL -> /api/issues
+
+Method -> POST - Time -> 1779426695004 - URL -> /api/issues
+
+Method -> POST - Time -> 1779426770341 - URL -> /api/auth/signup
+
+Method -> POST - Time -> 1779426783404 - URL -> /api/
+
+Method -> POST - Time -> 1779426807912 - URL -> /api/issues
+
+Method -> POST - Time -> 1779426906375 - URL -> /api/issues
+
+Method -> POST - Time -> 1779427591520 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779427728691 - URL -> /api/issues
+
+Method -> POST - Time -> 1779427735395 - URL -> /api/issues
+
+Method -> POST - Time -> 1779427834690 - URL -> /api/issues
+
+Method -> POST - Time -> 1779427835741 - URL -> /api/issues
+
+Method -> POST - Time -> 1779427871800 - URL -> /api/issues
+
+Method -> POST - Time -> 1779428008123 - URL -> /api/issues
+
+Method -> POST - Time -> 1779428009163 - URL -> /api/issues
+
+Method -> POST - Time -> 1779428024250 - URL -> /api/issues
+
+Method -> POST - Time -> 1779428136255 - URL -> /api/issues
+
+Method -> POST - Time -> 1779428137277 - URL -> /api/issues
+
+Method -> POST - Time -> 1779428138078 - URL -> /api/issues
+
+Method -> POST - Time -> 1779428141032 - URL -> /api/issues
+
+Method -> POST - Time -> 1779428142367 - URL -> /api/issues
+
+Method -> POST - Time -> 1779428177571 - URL -> /api/issues
+
+Method -> POST - Time -> 1779428464065 - URL -> /api/issues
+
+Method -> POST - Time -> 1779428497194 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779428515101 - URL -> /api/issues
+
+Method -> POST - Time -> 1779428529529 - URL -> /api/issues
+
+Method -> POST - Time -> 1779428570533 - URL -> /api/issues
+
+Method -> GET - Time -> 1779444664549 - URL -> /api/issues
+
+Method -> GET - Time -> 1779444732485 - URL -> /api/issues?sort=newest
+
+Method -> GET - Time -> 1779444742253 - URL -> /api/issues?sort=newest
+
+Method -> GET - Time -> 1779444760972 - URL -> /api/issues?sort=oldest
+
+Method -> GET - Time -> 1779444817169 - URL -> /api/issues?sort=oldest&type=bug
+
+Method -> GET - Time -> 1779444832296 - URL -> /api/issues?sort=oldest&type=feature_request
+
+Method -> GET - Time -> 1779444860192 - URL -> /api/issues?sort=oldest&type=feature_request&status=open
+
+Method -> GET - Time -> 1779444871326 - URL -> /api/issues?sort=oldest&type=&status=open
+
+Method -> GET - Time -> 1779444894716 - URL -> /api/issues?sort=oldest&type=&status=in_progress
+
+Method -> GET - Time -> 1779444914230 - URL -> /api/issues?sort=oldest&type=&status=resolved
+
+Method -> GET - Time -> 1779465541000 - URL -> /api/issues?sort=oldest&type=&status=resolved
+
+Method -> GET - Time -> 1779465551607 - URL -> /api/issues?sort=oldest
+
+Method -> GET - Time -> 1779465610404 - URL -> /api//issues/1
+
+Method -> GET - Time -> 1779465613760 - URL -> /api//issues/1
+
+Method -> GET - Time -> 1779465620851 - URL -> /api/issues/1
+
+Method -> GET - Time -> 1779465658104 - URL -> /api/issues/1
+
+Method -> GET - Time -> 1779465710676 - URL -> /api/issues/1
+
+Method -> GET - Time -> 1779465715490 - URL -> /api/issues/1
+
+Method -> GET - Time -> 1779465760570 - URL -> /api/issues/1
+
+Method -> GET - Time -> 1779465790906 - URL -> /api/issues/1
+
+Method -> GET - Time -> 1779465846430 - URL -> /api/issues/1
+
+Method -> GET - Time -> 1779465867147 - URL -> /api/issues/1
+
+Method -> GET - Time -> 1779466072911 - URL -> /api/issues/1
+
+Method -> GET - Time -> 1779466147597 - URL -> /api/issues/2
+
+Method -> GET - Time -> 1779466214838 - URL -> /api/issues/3
+
+Method -> GET - Time -> 1779468284432 - URL -> /api/issues/3
+
+Method -> PATCH - Time -> 1779469792740 - URL -> /api/issues/3
+
+Method -> PATCH - Time -> 1779469812333 - URL -> /api/issues/3
+
+Method -> PATCH - Time -> 1779469898950 - URL -> /api/issues/3
+
+Method -> PATCH - Time -> 1779469910182 - URL -> /api/issues/3
+
+Method -> PATCH - Time -> 1779469937890 - URL -> /api/issues/3
+
+Method -> PATCH - Time -> 1779469951165 - URL -> /api/issues/3
+
+Method -> DELETE - Time -> 1779470507371 - URL -> /api/issues/3
+
+Method -> DELETE - Time -> 1779470519457 - URL -> /api/issues/3
+
+Method -> POST - Time -> 1779508400831 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779508441075 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779508665762 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779508681611 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779508689605 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779509047457 - URL -> /api/auth/signup
+
+Method -> POST - Time -> 1779509062807 - URL -> /api/auth/signup
+
+Method -> POST - Time -> 1779509146548 - URL -> /api/auth/signup
+
+Method -> POST - Time -> 1779509200144 - URL -> /api/auth/signup
+
+Method -> POST - Time -> 1779509317760 - URL -> /api/auth/signup
+
+Method -> POST - Time -> 1779509509047 - URL -> /api/auth/signup
+
+Method -> POST - Time -> 1779509524014 - URL -> /api/auth/signup
+
+Method -> POST - Time -> 1779509709165 - URL -> /api/auth/signup
+
+Method -> POST - Time -> 1779509725916 - URL -> /api/auth/signup
+
+Method -> POST - Time -> 1779509841790 - URL -> /api/auth/login
+
+Method -> POST - Time -> 1779510234827 - URL -> /api/issues
+
+Method -> GET - Time -> 1779510283255 - URL -> /api/issues?sort=oldest
+
+Method -> GET - Time -> 1779510326411 - URL -> /api/issues?sort=oldest&type=feature_request
+
+Method -> GET - Time -> 1779510350584 - URL -> /api/issues?sort=newest&type=feature_request
+
+Method -> GET - Time -> 1779510362055 - URL -> /api/issues?sort=newest
+
+Method -> GET - Time -> 1779510438011 - URL -> /api/issues/5
+
+Method -> PATCH - Time -> 1779510490774 - URL -> /api/issues/5
+
+Method -> PATCH - Time -> 1779510571582 - URL -> /api/issues/5
+
+Method -> PATCH - Time -> 1779510594290 - URL -> /api/issues/5
+
+Method -> PATCH - Time -> 1779510611418 - URL -> /api/issues/3
+
+Method -> PATCH - Time -> 1779510623801 - URL -> /api/issues/5
+
+Method -> GET - Time -> 1779510706966 - URL -> /api/issues?sort=newest
+
+Method -> POST - Time -> 1779510727648 - URL -> /api/issues
+
+Method -> DELETE - Time -> 1779510744574 - URL -> /api/issues/6
+
+Method -> DELETE - Time -> 1779510773326 - URL -> /api/issues/6
+
+Method -> GET - Time -> 1779511472473 - URL -> /api/ssues?sort=newest
+
+Method -> GET - Time -> 1779511493227 - URL -> /api/issues?sort=newest
+
+Method -> GET - Time -> 1779511496059 - URL -> /favicon.ico
+
+Method -> GET - Time -> 1779512569978 - URL -> /api/issues?sort=newest
